@@ -1,12 +1,2 @@
 ##### Let's dive into Bolt.
-
-- Getting Started
-- Sublime Project File
-- Build Config File
-- Project Structure
-- Bower
-- CSS
-- Servers
-- Bolt Build Output
-- Grunt
-- Deployments
+Send me an email or log an issue if you're having a problem or a question.
