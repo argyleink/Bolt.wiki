@@ -1,0 +1,1 @@
+See `app.coffee`. Manage all your configuration and files in 1 location: jade, stylus, etc. This is simpler than having them scattered around, and it also enables Jade and Stylus to receive config data and use it in your templates or functions.
