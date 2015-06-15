@@ -35,4 +35,5 @@ See the `tasks/` directory. All Grunt work is written in coffeescript because it
 - [Stylus](https://github.com/gruntjs/grunt-contrib-stylus): Compiles all stylus files, with source maps during dev.
 - [Uglify](https://github.com/gruntjs/grunt-contrib-uglify): Crunches and combines javascript
 - [CSSo](https://github.com/css/csso): Stylus doesnt do the best crunching, CSSo does amazing things to your css before sending it to production.
+- [PurifyCSS](https://github.com/purifycss/purifycss) Removes CSS not used in your project, drastically reducing file size in most instances.
 - [Watch](https://github.com/gruntjs/grunt-contrib-watch): Runs tasks when certain files change
