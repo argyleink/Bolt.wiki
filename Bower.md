@@ -1,3 +1,0 @@
-Thanks to [wiredep](https://github.com/taptapship/wiredep), passes those dependencies on to Stylus and Jade, where the array is turns into imports, links and scripts. Badass.
-
-A local copy of Bower is included in this system, for the Heroku integration aspects of this system. If you dont like Bower or don't plan to deploy to Heroku, then don't worry about Bower. But if you do like Bower, then do your thang.
